@@ -390,17 +390,3 @@ asyncio.run(listen())
 ```
 Data Source (Simulator/Binance) → OHLC Aggregator → WebSocket (Push) + REST API (Pull)
 ```
-
-## Requirements
-
-✅ OOP Models (Tick & OHLC classes)  
-✅ Data Streaming (Binance Testnet / Simulation)  
-✅ OHLC Aggregation (1-second candles)  
-✅ REST API (Pull model)  
-✅ WebSocket Broadcast (Push model)  
-✅ Symbol Management (add/remove)  
-✅ Service Restart Capability
-
-## Documentation
-
-- `testings/README.md` - Test suite documentation
