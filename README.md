@@ -16,11 +16,9 @@ A real-time cryptocurrency price streaming system that aggregates tick data into
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/AshishJ4197/Live-Crypto-Price-Streaming.git
+cd Live-Crypto-Price-Streaming
 ```
-
-Replace `yourusername` and `your-repo-name` with your actual GitHub username and repository name.
 
 ## Installation
 
